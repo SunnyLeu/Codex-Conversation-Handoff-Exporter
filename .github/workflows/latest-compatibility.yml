@@ -115,14 +115,22 @@ jobs:
         if: steps.cargo_edit.outcome == 'success'
         continue-on-error: true
         shell: pwsh
+        env:
+          CARGO_NET_OFFLINE: "false"
         run: |
           & ./tools/Sync-Rust-Version.ps1 -Version $env:LATEST_RUST
-          & cargo '+stable' upgrade --incompatible allow --pinned allow --recursive true
-          if ($LASTEXITCODE -ne 0) { throw 'cargo upgrade failed: cannot claim all dependencies were tested' }
-          & cargo '+stable' update --verbose
-          if ($LASTEXITCODE -ne 0) { throw 'cargo update failed: Cargo.lock is incomplete' }
-          & cargo '+stable' metadata --format-version 1 --no-deps --locked | Out-Null
-          if ($LASTEXITCODE -ne 0) { throw 'Updated manifest/lockfile are inconsistent' }
+          # cargo-edit 0.13.13 invokes cargo update --offline internally for
+          # recursive updates. Keep manifest upgrades (including incompatible
+          # and pinned requirements), but let native Cargo resolve the full
+          # lockfile online instead of relying on the restored crate cache.
+          & cargo '+stable' upgrade --incompatible allow --pinned allow --recursive false
+          if ($LASTEXITCODE -ne 0) { throw 'Cargo manifest upgrade failed: cannot claim all dependencies were tested' }
+          & cargo '+stable' update --verbose --config 'net.offline=false'
+          if ($LASTEXITCODE -ne 0) { throw 'Online Cargo dependency resolution failed: Cargo.lock is incomplete' }
+          & cargo '+stable' fetch --locked --config 'net.offline=false'
+          if ($LASTEXITCODE -ne 0) { throw 'Locked Cargo dependency fetch failed' }
+          & cargo '+stable' metadata --format-version 1 --locked --config 'net.offline=false' | Out-Null
+          if ($LASTEXITCODE -ne 0) { throw 'Updated manifest/lockfile dependency graph is inconsistent' }
           & ./tools/Assert-Rust-Version-Consistency.ps1
 
       - name: rustfmt with latest combined versions
