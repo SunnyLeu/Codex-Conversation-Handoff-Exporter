@@ -1,4 +1,4 @@
-# Third-party notices — Codex Conversation Handoff Exporter 2.3.1
+# Third-party notices — Codex Conversation Handoff Exporter 2.4.0
 
 This application is MIT-licensed. Each listed dependency retains its own upstream license.
 The inventory below is derived from the locked Cargo dependency graph and the exact vendored sources.
@@ -6,7 +6,7 @@ It includes build-only and platform-specific dependencies as well as native Zsta
 
 ## Rust standard library and icon
 
-Rust 1.100.0 standard library: `licenses/Rust-1.100.0-*`.
+Rust 1.100.1 standard library: `licenses/Rust-1.100.1-*`.
 Noto Emoji derived icon: `assets/LICENSE-NOTO-EMOJI-SVG.txt`.
 Zstandard 1.6.0 native sources are provided by Cargo-managed `zstd-sys` 2.2.0+zstd.1.6.0, statically linked.
 See `licenses/Zstandard-LICENSE.txt` and the complete upstream notices below.
@@ -15,30 +15,30 @@ See `licenses/Zstandard-LICENSE.txt` and the complete upstream notices below.
 
 | Package | Version | Upstream license expression |
 |---|---|---|
-| `ahash` | `0.8.14` | MIT OR Apache-2.0 |
+| `ahash` | `0.8.17` | MIT OR Apache-2.0 |
 | `aho-corasick` | `1.1.5` | Unlicense OR MIT |
-| `android_system_properties` | `0.1.6` | MIT OR Apache-2.0 |
-| `anstream` | `1.0.0` | MIT OR Apache-2.0 |
-| `anstyle` | `1.0.14` | MIT OR Apache-2.0 |
-| `anstyle-parse` | `1.0.0` | MIT OR Apache-2.0 |
-| `anstyle-query` | `1.1.5` | MIT OR Apache-2.0 |
-| `anstyle-wincon` | `3.0.11` | MIT OR Apache-2.0 |
+| `android_system_properties` | `0.1.7` | MIT OR Apache-2.0 |
+| `anstream` | `1.0.1` | MIT OR Apache-2.0 |
+| `anstyle` | `1.0.15` | MIT OR Apache-2.0 |
+| `anstyle-parse` | `1.0.1` | MIT OR Apache-2.0 |
+| `anstyle-query` | `1.1.6` | MIT OR Apache-2.0 |
+| `anstyle-wincon` | `3.0.12` | MIT OR Apache-2.0 |
 | `anyhow` | `1.0.105` | MIT OR Apache-2.0 |
 | `autocfg` | `1.5.1` | Apache-2.0 OR MIT |
-| `block-buffer` | `0.12.1` | MIT OR Apache-2.0 |
+| `block-buffer` | `0.12.2` | MIT OR Apache-2.0 |
 | `bumpalo` | `3.20.4` | MIT OR Apache-2.0 |
 | `bytes` | `1.12.2` | MIT |
-| `cc` | `1.11.3` | MIT OR Apache-2.0 |
+| `cc` | `1.14.0` | MIT OR Apache-2.0 |
 | `cfg-if` | `1.0.5` | MIT OR Apache-2.0 |
-| `chrono` | `0.4.45` | MIT OR Apache-2.0 |
+| `chrono` | `0.4.46` | MIT OR Apache-2.0 |
 | `clap` | `4.6.10` | MIT OR Apache-2.0 |
 | `clap_builder` | `4.6.10` | MIT OR Apache-2.0 |
 | `clap_derive` | `4.6.9` | MIT OR Apache-2.0 |
 | `clap_lex` | `1.1.2` | MIT OR Apache-2.0 |
-| `colorchoice` | `1.0.5` | MIT OR Apache-2.0 |
+| `colorchoice` | `1.0.6` | MIT OR Apache-2.0 |
 | `const-oid` | `0.10.3` | Apache-2.0 OR MIT |
 | `core-foundation-sys` | `0.8.7` | MIT OR Apache-2.0 |
-| `cpufeatures` | `0.3.1` | MIT OR Apache-2.0 |
+| `cpufeatures` | `0.3.2` | MIT OR Apache-2.0 |
 | `crossbeam-deque` | `0.8.8` | MIT OR Apache-2.0 |
 | `crossbeam-epoch` | `0.9.21` | MIT OR Apache-2.0 |
 | `crossbeam-utils` | `0.8.23` | MIT OR Apache-2.0 |
@@ -47,37 +47,37 @@ See `licenses/Zstandard-LICENSE.txt` and the complete upstream notices below.
 | `either` | `1.19.0` | MIT OR Apache-2.0 |
 | `equivalent` | `1.0.3` | Apache-2.0 OR MIT |
 | `faststr` | `0.2.34` | MIT OR Apache-2.0 |
-| `find-msvc-tools` | `0.1.15` | MIT OR Apache-2.0 |
+| `find-msvc-tools` | `0.1.18` | MIT OR Apache-2.0 |
 | `foldhash` | `0.2.0` | Zlib |
 | `futures-core` | `0.3.34` | MIT OR Apache-2.0 |
 | `futures-task` | `0.3.34` | MIT OR Apache-2.0 |
 | `futures-util` | `0.3.34` | MIT OR Apache-2.0 |
-| `getrandom` | `0.4.3` | MIT OR Apache-2.0 |
+| `getrandom` | `0.4.4` | MIT OR Apache-2.0 |
 | `hashbrown` | `0.17.2` | MIT OR Apache-2.0 |
 | `heck` | `0.5.0` | MIT OR Apache-2.0 |
-| `hybrid-array` | `0.4.15` | MIT OR Apache-2.0 |
+| `hybrid-array` | `0.4.16` | MIT OR Apache-2.0 |
 | `iana-time-zone` | `0.1.65` | MIT OR Apache-2.0 |
 | `iana-time-zone-haiku` | `0.1.2` | MIT OR Apache-2.0 |
-| `indexmap` | `2.14.2` | Apache-2.0 OR MIT |
+| `indexmap` | `2.15.0` | Apache-2.0 OR MIT |
 | `is_terminal_polyfill` | `1.70.2` | MIT OR Apache-2.0 |
 | `itoa` | `1.0.19` | MIT OR Apache-2.0 |
 | `jobserver` | `0.1.35` | MIT OR Apache-2.0 |
 | `js-sys` | `0.3.107` | MIT OR Apache-2.0 |
 | `libc` | `0.2.191` | MIT OR Apache-2.0 |
 | `log` | `0.4.35` | MIT OR Apache-2.0 |
-| `memchr` | `2.8.3` | Unlicense OR MIT |
+| `memchr` | `2.8.4` | Unlicense OR MIT |
 | `munge` | `0.4.7` | MIT |
 | `munge_macro` | `0.4.7` | MIT |
 | `num-traits` | `0.2.19` | MIT OR Apache-2.0 |
 | `once_cell` | `1.21.4` | MIT OR Apache-2.0 |
 | `once_cell_polyfill` | `1.70.2` | MIT OR Apache-2.0 |
-| `pin-project-lite` | `0.2.18` | Apache-2.0 OR MIT |
+| `pin-project-lite` | `0.2.19` | Apache-2.0 OR MIT |
 | `pkg-config` | `0.3.34` | MIT OR Apache-2.0 |
 | `proc-macro2` | `1.0.107` | MIT OR Apache-2.0 |
 | `ptr_meta` | `0.3.2` | MIT |
 | `ptr_meta_derive` | `0.3.2` | MIT |
 | `quote` | `1.0.47` | MIT OR Apache-2.0 |
-| `r-efi` | `6.0.0` | MIT OR Apache-2.0 OR LGPL-2.1-or-later |
+| `r-efi` | `7.2.0` | MIT OR Apache-2.0 OR LGPL-2.1-or-later |
 | `rancor` | `0.1.3` | MIT |
 | `rayon` | `1.12.0` | MIT OR Apache-2.0 |
 | `rayon-core` | `1.13.0` | MIT OR Apache-2.0 |
@@ -91,12 +91,12 @@ See `licenses/Zstandard-LICENSE.txt` and the complete upstream notices below.
 | `rkyv_derive` | `0.8.18` | MIT |
 | `rustversion` | `1.0.23` | MIT OR Apache-2.0 |
 | `same-file` | `1.0.6` | Unlicense/MIT |
-| `serde` | `1.0.229` | MIT OR Apache-2.0 |
-| `serde_core` | `1.0.229` | MIT OR Apache-2.0 |
-| `serde_derive` | `1.0.229` | MIT OR Apache-2.0 |
-| `serde_json` | `1.0.154` | MIT OR Apache-2.0 |
+| `serde` | `1.0.230` | MIT OR Apache-2.0 |
+| `serde_core` | `1.0.230` | MIT OR Apache-2.0 |
+| `serde_derive` | `1.0.230` | MIT OR Apache-2.0 |
+| `serde_json` | `1.0.157` | MIT OR Apache-2.0 |
 | `serde_spanned` | `1.1.3` | MIT OR Apache-2.0 |
-| `sha2` | `0.11.2` | MIT OR Apache-2.0 |
+| `sha2` | `0.11.3` | MIT OR Apache-2.0 |
 | `shlex` | `2.0.1` | MIT OR Apache-2.0 |
 | `simdutf8` | `0.1.5` | MIT OR Apache-2.0 |
 | `slab` | `0.4.12` | MIT |
@@ -118,7 +118,7 @@ See `licenses/Zstandard-LICENSE.txt` and the complete upstream notices below.
 | `utf8parse` | `0.2.2` | Apache-2.0 OR MIT |
 | `uuid` | `1.29.3` | Apache-2.0 OR MIT |
 | `version_check` | `0.9.5` | MIT/Apache-2.0 |
-| `walkdir` | `2.5.1` | Unlicense/MIT |
+| `walkdir` | `3.1.0` | Unlicense OR MIT |
 | `wasm-bindgen` | `0.2.130` | MIT OR Apache-2.0 |
 | `wasm-bindgen-macro` | `0.2.130` | MIT OR Apache-2.0 |
 | `wasm-bindgen-macro-support` | `0.2.130` | MIT OR Apache-2.0 |
@@ -127,9 +127,11 @@ See `licenses/Zstandard-LICENSE.txt` and the complete upstream notices below.
 | `windows-core` | `0.62.2` | MIT OR Apache-2.0 |
 | `windows-implement` | `0.60.2` | MIT OR Apache-2.0 |
 | `windows-interface` | `0.59.3` | MIT OR Apache-2.0 |
+| `windows-link` | `0.101.0` | MIT OR Apache-2.0 |
 | `windows-link` | `0.2.1` | MIT OR Apache-2.0 |
 | `windows-result` | `0.4.1` | MIT OR Apache-2.0 |
 | `windows-strings` | `0.5.1` | MIT OR Apache-2.0 |
+| `windows-sys` | `0.101.0` | MIT OR Apache-2.0 |
 | `windows-sys` | `0.61.2` | MIT OR Apache-2.0 |
 | `winnow` | `1.0.5` | MIT |
 | `winresource` | `0.1.34` | MIT |
@@ -143,13 +145,14 @@ See `licenses/Zstandard-LICENSE.txt` and the complete upstream notices below.
 ## Complete upstream license and notice files
 
 Files with identical SHA-256 bytes are consolidated; each entry retains its vendored path.
+Hashes identify the original source bytes; text is rendered with LF line endings and trailing horizontal whitespace removed.
 
 ### License text 1 (SHA-256 `01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f`)
 
 - `aho-corasick` `1.1.5`: `COPYING`
-- `memchr` `2.8.3`: `COPYING`
+- `memchr` `2.8.4`: `COPYING`
 - `same-file` `1.0.6`: `COPYING`
-- `walkdir` `2.5.1`: `COPYING`
+- `walkdir` `3.1.0`: `COPYING`
 - `winapi-util` `0.1.11`: `COPYING`
 
 ````text
@@ -160,7 +163,7 @@ You may use this code under the terms of either license.
 
 ### License text 2 (SHA-256 `0444c6991eead6822f7b9102e654448d51624431119546492e8b231db42c48bb`)
 
-- `ahash` `0.8.14`: `LICENSE-MIT`
+- `ahash` `0.8.17`: `LICENSE-MIT`
 
 ````text
 Copyright (c) 2018 Tom Kaitchuck
@@ -409,7 +412,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### License text 5 (SHA-256 `0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594`)
 
-- `pin-project-lite` `0.2.18`: `LICENSE-APACHE`
+- `pin-project-lite` `0.2.19`: `LICENSE-APACHE`
 
 ````text
 
@@ -594,8 +597,8 @@ DEALINGS IN THE SOFTWARE.
 ### License text 6 (SHA-256 `0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f`)
 
 - `aho-corasick` `1.1.5`: `LICENSE-MIT`
-- `memchr` `2.8.3`: `LICENSE-MIT`
-- `walkdir` `2.5.1`: `LICENSE-MIT`
+- `memchr` `2.8.4`: `LICENSE-MIT`
+- `walkdir` `3.1.0`: `LICENSE-MIT`
 
 ````text
 The MIT License (MIT)
@@ -927,7 +930,7 @@ SOFTWARE.
 
 ### License text 12 (SHA-256 `216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06`)
 
-- `android_system_properties` `0.1.6`: `LICENSE-APACHE`
+- `android_system_properties` `0.1.7`: `LICENSE-APACHE`
 
 ````text
 Copyright 2016 Nicolas Silva
@@ -950,16 +953,16 @@ limitations under the License.
 - `anyhow` `1.0.105`: `LICENSE-MIT`
 - `itoa` `1.0.19`: `LICENSE-MIT`
 - `once_cell` `1.21.4`: `LICENSE-MIT`
-- `pin-project-lite` `0.2.18`: `LICENSE-MIT`
+- `pin-project-lite` `0.2.19`: `LICENSE-MIT`
 - `proc-macro2` `1.0.107`: `LICENSE-MIT`
 - `quote` `1.0.47`: `LICENSE-MIT`
 - `ref-cast` `1.0.27`: `LICENSE-MIT`
 - `ref-cast-impl` `1.0.27`: `LICENSE-MIT`
 - `rustversion` `1.0.23`: `LICENSE-MIT`
-- `serde` `1.0.229`: `LICENSE-MIT`
-- `serde_core` `1.0.229`: `LICENSE-MIT`
-- `serde_derive` `1.0.229`: `LICENSE-MIT`
-- `serde_json` `1.0.154`: `LICENSE-MIT`
+- `serde` `1.0.230`: `LICENSE-MIT`
+- `serde_core` `1.0.230`: `LICENSE-MIT`
+- `serde_derive` `1.0.230`: `LICENSE-MIT`
+- `serde_json` `1.0.157`: `LICENSE-MIT`
 - `sonic-rs` `0.5.12`: `licenses/serde_json/LICENSE-MIT`
 - `syn` `2.0.119`: `LICENSE-MIT`
 - `syn` `3.0.10`: `LICENSE-MIT`
@@ -996,6 +999,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### License text 14 (SHA-256 `249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe`)
 
+- `anstream` `1.0.1`: `LICENSE-APACHE`
 - `clap` `4.6.10`: `LICENSE-APACHE`
 - `clap_builder` `4.6.10`: `LICENSE-APACHE`
 - `clap_derive` `4.6.9`: `LICENSE-APACHE`
@@ -1517,9 +1521,9 @@ DEALINGS IN THE SOFTWARE.
 
 ### License text 19 (SHA-256 `378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397`)
 
-- `cc` `1.11.3`: `LICENSE-MIT`
+- `cc` `1.14.0`: `LICENSE-MIT`
 - `cfg-if` `1.0.5`: `LICENSE-MIT`
-- `find-msvc-tools` `0.1.15`: `LICENSE-MIT`
+- `find-msvc-tools` `0.1.18`: `LICENSE-MIT`
 - `jobserver` `0.1.35`: `LICENSE-MIT`
 - `js-sys` `0.3.107`: `LICENSE-MIT`
 - `pkg-config` `0.3.34`: `LICENSE-MIT`
@@ -2278,7 +2282,7 @@ limitations under the License.
 
 ### License text 26 (SHA-256 `523a42c25d245dde9c015f882cec7f4555aad883382a6cf19b4b7d9b2cd5419b`)
 
-- `getrandom` `0.4.3`: `LICENSE-MIT`
+- `getrandom` `0.4.4`: `LICENSE-MIT`
 
 ````text
 Copyright (c) 2018-2026 The rust-random Project Developers
@@ -2407,10 +2411,10 @@ DEALINGS IN THE SOFTWARE.
 - `ref-cast` `1.0.27`: `LICENSE-APACHE`
 - `ref-cast-impl` `1.0.27`: `LICENSE-APACHE`
 - `rustversion` `1.0.23`: `LICENSE-APACHE`
-- `serde` `1.0.229`: `LICENSE-APACHE`
-- `serde_core` `1.0.229`: `LICENSE-APACHE`
-- `serde_derive` `1.0.229`: `LICENSE-APACHE`
-- `serde_json` `1.0.154`: `LICENSE-APACHE`
+- `serde` `1.0.230`: `LICENSE-APACHE`
+- `serde_core` `1.0.230`: `LICENSE-APACHE`
+- `serde_derive` `1.0.230`: `LICENSE-APACHE`
+- `serde_json` `1.0.157`: `LICENSE-APACHE`
 - `sonic-number` `0.1.3`: `licenses/LICENSE-rust`
 - `sonic-rs` `0.5.12`: `licenses/LICENSE-rust`
 - `sonic-rs` `0.5.12`: `licenses/serde_json/LICENSE-APACHE`
@@ -3140,16 +3144,16 @@ limitations under the License.
 
 ### License text 37 (SHA-256 `6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6`)
 
-- `anstream` `1.0.0`: `LICENSE-MIT`
-- `anstyle` `1.0.14`: `LICENSE-MIT`
-- `anstyle-parse` `1.0.0`: `LICENSE-MIT`
-- `anstyle-query` `1.1.5`: `LICENSE-MIT`
-- `anstyle-wincon` `3.0.11`: `LICENSE-MIT`
+- `anstream` `1.0.1`: `LICENSE-MIT`
+- `anstyle` `1.0.15`: `LICENSE-MIT`
+- `anstyle-parse` `1.0.1`: `LICENSE-MIT`
+- `anstyle-query` `1.1.6`: `LICENSE-MIT`
+- `anstyle-wincon` `3.0.12`: `LICENSE-MIT`
 - `clap` `4.6.10`: `LICENSE-MIT`
 - `clap_builder` `4.6.10`: `LICENSE-MIT`
 - `clap_derive` `4.6.9`: `LICENSE-MIT`
 - `clap_lex` `1.1.2`: `LICENSE-MIT`
-- `colorchoice` `1.0.5`: `LICENSE-MIT`
+- `colorchoice` `1.0.6`: `LICENSE-MIT`
 - `is_terminal_polyfill` `1.70.2`: `LICENSE-MIT`
 - `once_cell_polyfill` `1.70.2`: `LICENSE-MIT`
 - `serde_spanned` `1.1.3`: `LICENSE-MIT`
@@ -3219,7 +3223,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### License text 39 (SHA-256 `70c9d40f1f9545c3f133b8a67206e89da850f6468eed072281bb3701514114a9`)
 
-- `hybrid-array` `0.4.15`: `LICENSE-MIT`
+- `hybrid-array` `0.4.16`: `LICENSE-MIT`
 
 ````text
 Copyright (c) 2022-2026 The RustCrypto Project Developers
@@ -3313,7 +3317,7 @@ DEALINGS IN THE SOFTWARE.
 ### License text 42 (SHA-256 `73b9dc2e79c7308998dd30296e073aefaefb944a68fb89aa412c23c0edcabcaa`)
 
 - `const-oid` `0.10.3`: `LICENSE-MIT`
-- `cpufeatures` `0.3.1`: `LICENSE-MIT`
+- `cpufeatures` `0.3.2`: `LICENSE-MIT`
 
 ````text
 Copyright (c) 2020-2026 The RustCrypto Project Developers
@@ -3488,9 +3492,9 @@ DEALINGS IN THE SOFTWARE.
 ### License text 47 (SHA-256 `7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c`)
 
 - `aho-corasick` `1.1.5`: `UNLICENSE`
-- `memchr` `2.8.3`: `UNLICENSE`
+- `memchr` `2.8.4`: `UNLICENSE`
 - `same-file` `1.0.6`: `UNLICENSE`
-- `walkdir` `2.5.1`: `UNLICENSE`
+- `walkdir` `3.1.0`: `UNLICENSE`
 - `winapi-util` `0.1.11`: `UNLICENSE`
 
 ````text
@@ -3522,7 +3526,7 @@ For more information, please refer to <http://unlicense.org/>
 
 ### License text 48 (SHA-256 `80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e`)
 
-- `android_system_properties` `0.1.6`: `LICENSE-MIT`
+- `android_system_properties` `0.1.7`: `LICENSE-MIT`
 
 ````text
 The MIT License (MIT)
@@ -3549,7 +3553,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### License text 49 (SHA-256 `831e0f43ad0bf014c1c4fec5767aae470434c1d66d6e671be2d823e729063e25`)
 
-- `sha2` `0.11.2`: `LICENSE-MIT`
+- `sha2` `0.11.3`: `LICENSE-MIT`
 
 ````text
 Copyright (c) 2016-2026 The RustCrypto Project Developers
@@ -3694,7 +3698,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### License text 54 (SHA-256 `946c9835d8034d24404f8cfec5f4654cee5dad17e944afc3d06d742cf2882831`)
 
-- `chrono` `0.4.45`: `LICENSE.txt`
+- `chrono` `0.4.46`: `LICENSE.txt`
 
 ````text
 Rust-chrono is dual-licensed under The MIT License [1] and
@@ -3940,7 +3944,7 @@ limitations under the License.
 
 ### License text 55 (SHA-256 `98181e7249d0c01737645ec982499ce99a0f07eb8f7d625b8840d799d10dbc01`)
 
-- `block-buffer` `0.12.1`: `LICENSE-MIT`
+- `block-buffer` `0.12.2`: `LICENSE-MIT`
 
 ````text
 Copyright (c) 2018-2025 The RustCrypto Project Developers
@@ -4217,10 +4221,10 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### License text 58 (SHA-256 `a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2`)
 
-- `ahash` `0.8.14`: `LICENSE-APACHE`
+- `ahash` `0.8.17`: `LICENSE-APACHE`
 - `autocfg` `1.5.1`: `LICENSE-APACHE`
 - `bumpalo` `3.20.4`: `LICENSE-APACHE`
-- `cc` `1.11.3`: `LICENSE-APACHE`
+- `cc` `1.14.0`: `LICENSE-APACHE`
 - `cfg-if` `1.0.5`: `LICENSE-APACHE`
 - `core-foundation-sys` `0.8.7`: `LICENSE-APACHE`
 - `crossbeam-deque` `0.8.8`: `LICENSE-APACHE`
@@ -4228,10 +4232,10 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - `crossbeam-utils` `0.8.23`: `LICENSE-APACHE`
 - `either` `1.19.0`: `LICENSE-APACHE`
 - `equivalent` `1.0.3`: `LICENSE-APACHE`
-- `find-msvc-tools` `0.1.15`: `LICENSE-APACHE`
+- `find-msvc-tools` `0.1.18`: `LICENSE-APACHE`
 - `hashbrown` `0.17.2`: `LICENSE-APACHE`
 - `heck` `0.5.0`: `LICENSE-APACHE`
-- `indexmap` `2.14.2`: `LICENSE-APACHE`
+- `indexmap` `2.15.0`: `LICENSE-APACHE`
 - `jobserver` `0.1.35`: `LICENSE-APACHE`
 - `js-sys` `0.3.107`: `LICENSE-APACHE`
 - `log` `0.4.35`: `LICENSE-APACHE`
@@ -4484,13 +4488,13 @@ SOFTWARE.
 
 ### License text 60 (SHA-256 `a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5`)
 
-- `block-buffer` `0.12.1`: `LICENSE-APACHE`
+- `block-buffer` `0.12.2`: `LICENSE-APACHE`
 - `const-oid` `0.10.3`: `LICENSE-APACHE`
-- `cpufeatures` `0.3.1`: `LICENSE-APACHE`
+- `cpufeatures` `0.3.2`: `LICENSE-APACHE`
 - `crypto-common` `0.2.2`: `LICENSE-APACHE`
 - `digest` `0.11.3`: `LICENSE-APACHE`
-- `hybrid-array` `0.4.15`: `LICENSE-APACHE`
-- `sha2` `0.11.2`: `LICENSE-APACHE`
+- `hybrid-array` `0.4.16`: `LICENSE-APACHE`
+- `sha2` `0.11.3`: `LICENSE-APACHE`
 
 ````text
                               Apache License
@@ -4698,7 +4702,7 @@ limitations under the License.
 
 ### License text 61 (SHA-256 `aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf`)
 
-- `getrandom` `0.4.3`: `LICENSE-APACHE`
+- `getrandom` `0.4.4`: `LICENSE-APACHE`
 
 ````text
                               Apache License
@@ -5048,9 +5052,11 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - `windows-core` `0.62.2`: `license-apache-2.0`
 - `windows-implement` `0.60.2`: `license-apache-2.0`
 - `windows-interface` `0.59.3`: `license-apache-2.0`
+- `windows-link` `0.101.0`: `license-apache-2.0`
 - `windows-link` `0.2.1`: `license-apache-2.0`
 - `windows-result` `0.4.1`: `license-apache-2.0`
 - `windows-strings` `0.5.1`: `license-apache-2.0`
+- `windows-sys` `0.101.0`: `license-apache-2.0`
 - `windows-sys` `0.61.2`: `license-apache-2.0`
 
 ````text
@@ -5262,9 +5268,11 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - `windows-core` `0.62.2`: `license-mit`
 - `windows-implement` `0.60.2`: `license-mit`
 - `windows-interface` `0.59.3`: `license-mit`
+- `windows-link` `0.101.0`: `license-mit`
 - `windows-link` `0.2.1`: `license-mit`
 - `windows-result` `0.4.1`: `license-mit`
 - `windows-strings` `0.5.1`: `license-mit`
+- `windows-sys` `0.101.0`: `license-mit`
 - `windows-sys` `0.61.2`: `license-mit`
 
 ````text
@@ -5293,12 +5301,11 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### License text 69 (SHA-256 `c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08`)
 
-- `anstream` `1.0.0`: `LICENSE-APACHE`
-- `anstyle` `1.0.14`: `LICENSE-APACHE`
-- `anstyle-parse` `1.0.0`: `LICENSE-APACHE`
-- `anstyle-query` `1.1.5`: `LICENSE-APACHE`
-- `anstyle-wincon` `3.0.11`: `LICENSE-APACHE`
-- `colorchoice` `1.0.5`: `LICENSE-APACHE`
+- `anstyle` `1.0.15`: `LICENSE-APACHE`
+- `anstyle-parse` `1.0.1`: `LICENSE-APACHE`
+- `anstyle-query` `1.1.6`: `LICENSE-APACHE`
+- `anstyle-wincon` `3.0.12`: `LICENSE-APACHE`
+- `colorchoice` `1.0.6`: `LICENSE-APACHE`
 - `is_terminal_polyfill` `1.70.2`: `LICENSE-APACHE`
 - `once_cell_polyfill` `1.70.2`: `LICENSE-APACHE`
 
@@ -5805,7 +5812,92 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ````
 
-### License text 74 (SHA-256 `cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30`)
+### License text 74 (SHA-256 `cfb1806058da831762bbfd08d2f44da0f4cba49339e0782d8985ed84d42de75e`)
+
+- `r-efi` `7.2.0`: `AUTHORS`
+
+````text
+LICENSE:
+        This project is triple-licensed under the MIT License, the Apache
+        License, Version 2.0, and the GNU Lesser General Public License,
+        Version 2.1+.
+
+AUTHORS-MIT:
+        Permission is hereby granted, free of charge, to any person obtaining a
+        copy of this software and associated documentation files (the
+        "Software"), to deal in the Software without restriction, including
+        without limitation the rights to use, copy, modify, merge, publish,
+        distribute, sublicense, and/or sell copies of the Software, and to
+        permit persons to whom the Software is furnished to do so, subject to
+        the following conditions:
+
+        The above copyright notice and this permission notice shall be included
+        in all copies or substantial portions of the Software.
+
+        THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+        OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+        MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+        IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+        CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+        TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+        SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+AUTHORS-ASL:
+        Licensed under the Apache License, Version 2.0 (the "License");
+        you may not use this file except in compliance with the License.
+        You may obtain a copy of the License at
+
+                http://www.apache.org/licenses/LICENSE-2.0
+
+        Unless required by applicable law or agreed to in writing, software
+        distributed under the License is distributed on an "AS IS" BASIS,
+        WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+        See the License for the specific language governing permissions and
+        limitations under the License.
+
+AUTHORS-LGPL:
+        This program is free software; you can redistribute it and/or modify it
+        under the terms of the GNU Lesser General Public License as published
+        by the Free Software Foundation; either version 2.1 of the License, or
+        (at your option) any later version.
+
+        This program is distributed in the hope that it will be useful, but
+        WITHOUT ANY WARRANTY; without even the implied warranty of
+        MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+        Lesser General Public License for more details.
+
+        You should have received a copy of the GNU Lesser General Public License
+        along with this program; If not, see <http://www.gnu.org/licenses/>.
+
+COPYRIGHT: (ordered alphabetically)
+        Copyright (C) 2017-2023 Red Hat, Inc.
+        Copyright (C) 2019-2023 Microsoft Corporation
+        Copyright (C) 2022-2023 David Rheinsberg
+
+AUTHORS: (ordered alphabetically)
+        Alan Egerton <eggyal@gmail.com>
+        Alex James <theracermaster@gmail.com>
+        Ayush Singh <ayushsingh1325@gmail.com>
+        Boris-Chengbiao Zhou <bobo1239@web.de>
+        Bret Barkelew <bret@corthon.com>
+        Chris Fernald <chfernal@microsoft.com>
+        Christopher Zurcher <christopher.zurcher@microsoft.com>
+        David Rheinsberg <david@readahead.eu>
+        Dmitry Mostovenko <trueberserker@gmail.com>
+        Enric Balletbo i Serra <eballetb@redhat.com>
+        Hiroki Tokunaga <tokusan441@gmail.com>
+        Joe Richey <joerichey@google.com>
+        John Schock <joschock@microsoft.com>
+        Kat Perez <katperez@microsoft.com>
+        Michael Kubacki <michael.kubacki@microsoft.com>
+        Oliver Smith-Denny <osde@microsoft.com>
+        Richard Wiedenhöft <richard@wiedenhoeft.xyz>
+        Rob Bradford <robert.bradford@intel.com>, <rbradford@rivosinc.com>
+        Tom Gundersen <teg@jklm.no>
+        Trevor Gross <tmgross@umich.edu>
+````
+
+### License text 75 (SHA-256 `cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30`)
 
 - `tinyvec` `1.13.3`: `LICENSE-APACHE.md`
 
@@ -6014,7 +6106,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
    limitations under the License.
 ````
 
-### License text 75 (SHA-256 `d00db6780089a342323c989190482203a8f26f6291c5673f6c90a8584b16f207`)
+### License text 76 (SHA-256 `d00db6780089a342323c989190482203a8f26f6291c5673f6c90a8584b16f207`)
 
 - `faststr` `0.2.34`: `LICENSE-MIT`
 
@@ -6044,88 +6136,6 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
-````
-
-### License text 76 (SHA-256 `d027e91dbc9cdbb2f1190068e498bd6b61cff022b6a032b191021ba658d96111`)
-
-- `r-efi` `6.0.0`: `AUTHORS`
-
-````text
-LICENSE:
-        This project is triple-licensed under the MIT License, the Apache
-        License, Version 2.0, and the GNU Lesser General Public License,
-        Version 2.1+.
-
-AUTHORS-MIT:
-        Permission is hereby granted, free of charge, to any person obtaining a
-        copy of this software and associated documentation files (the
-        "Software"), to deal in the Software without restriction, including
-        without limitation the rights to use, copy, modify, merge, publish,
-        distribute, sublicense, and/or sell copies of the Software, and to
-        permit persons to whom the Software is furnished to do so, subject to
-        the following conditions:
-
-        The above copyright notice and this permission notice shall be included
-        in all copies or substantial portions of the Software.
-
-        THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-        OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-        MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-        IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-        CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-        TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
-        SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-AUTHORS-ASL:
-        Licensed under the Apache License, Version 2.0 (the "License");
-        you may not use this file except in compliance with the License.
-        You may obtain a copy of the License at
-
-                http://www.apache.org/licenses/LICENSE-2.0
-
-        Unless required by applicable law or agreed to in writing, software
-        distributed under the License is distributed on an "AS IS" BASIS,
-        WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-        See the License for the specific language governing permissions and
-        limitations under the License.
-
-AUTHORS-LGPL:
-        This program is free software; you can redistribute it and/or modify it
-        under the terms of the GNU Lesser General Public License as published
-        by the Free Software Foundation; either version 2.1 of the License, or
-        (at your option) any later version.
-
-        This program is distributed in the hope that it will be useful, but
-        WITHOUT ANY WARRANTY; without even the implied warranty of
-        MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
-        Lesser General Public License for more details.
-
-        You should have received a copy of the GNU Lesser General Public License
-        along with this program; If not, see <http://www.gnu.org/licenses/>.
-
-COPYRIGHT: (ordered alphabetically)
-        Copyright (C) 2017-2023 Red Hat, Inc.
-        Copyright (C) 2019-2023 Microsoft Corporation
-        Copyright (C) 2022-2023 David Rheinsberg
-
-AUTHORS: (ordered alphabetically)
-        Alan Egerton <eggyal@gmail.com>
-        Alex James <theracermaster@gmail.com>
-        Ayush Singh <ayushsingh1325@gmail.com>
-        Boris-Chengbiao Zhou <bobo1239@web.de>
-        Bret Barkelew <bret@corthon.com>
-        Christopher Zurcher <christopher.zurcher@microsoft.com>
-        David Rheinsberg <david@readahead.eu>
-        Dmitry Mostovenko <trueberserker@gmail.com>
-        Hiroki Tokunaga <tokusan441@gmail.com>
-        Joe Richey <joerichey@google.com>
-        John Schock <joschock@microsoft.com>
-        Michael Kubacki <michael.kubacki@microsoft.com>
-        Oliver Smith-Denny <osde@microsoft.com>
-        Richard Wiedenhöft <richard@wiedenhoeft.xyz>
-        Rob Bradford <robert.bradford@intel.com>, <rbradford@rivosinc.com>
-        Tom Gundersen <teg@jklm.no>
-        Trevor Gross <tmgross@umich.edu>
 ````
 
 ### License text 77 (SHA-256 `d2e7ec5355c96eeade56b09187ceb48a6a30299da3ce7531a66d3d11405ab963`)
@@ -6235,7 +6245,7 @@ DEALINGS IN THE SOFTWARE.
 
 ### License text 81 (SHA-256 `ecc269ef87fd38a1d98e30bfac9ba964a9dbd9315c3770fed98d4d7cb5882055`)
 
-- `indexmap` `2.14.2`: `LICENSE-MIT`
+- `indexmap` `2.15.0`: `LICENSE-MIT`
 
 ````text
 Copyright (c) 2016--2017
@@ -6703,4 +6713,4 @@ DEALINGS IN THE SOFTWARE.
 
 ## Dependencies without an included license text file
 
-The packages below do not contain standard LICENSE/COPYING/NOTICE files in their vendored directory. Their manifest-declared upstream licenses remain applicable; verify upstream terms before redistribution.
+All 126 registry packages have a license or notice file in the vendored sources. For `r-efi`, the upstream `AUTHORS` file includes the copyright and MIT permission notice alongside alternative license notices.

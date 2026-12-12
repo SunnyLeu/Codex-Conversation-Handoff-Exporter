@@ -9,7 +9,7 @@
 在本儲存庫的 [Releases](https://github.com/SunnyLeu/Codex-Conversation-Handoff-Exporter/releases)
 下載 Windows x64 套件：
 
-`Codex-Conversation-Handoff-Exporter-2.3.1-windows-x64.zip`
+`Codex-Conversation-Handoff-Exporter-2.4.0-windows-x64.zip`
 
 解壓後執行 `Codex-Conversation-Handoff-Exporter.exe`。
 EXE 不依賴固定安裝目錄、捷徑的「開始位置」或相鄰資源檔，可以移至自己偏好的位置。
@@ -122,9 +122,9 @@ Handoff 不是 Codex 原始資料夾備份，也不是可匯入 Codex 的官方�
 
 ## 從原始碼建置
 
-請在 Windows x64 安裝 **Rust 1.100.0 或更新版本的 MSVC 工具鏈**，
+請在 Windows x64 安裝 **Rust 1.100.1 或更新版本的 MSVC 工具鏈**，
 以及 Visual Studio C++ Build Tools（MSVC x64 工具集與 Windows SDK）。
-專案使用 `rust-toolchain.toml` 固定 Rust 1.100.0；如果改用其他版本，請重新執行相容性測試，並核對相應標準函式庫授權聲明。
+專案使用 `rust-toolchain.toml` 固定 Rust 1.100.1；如果改用其他版本，請重新執行相容性測試，並核對相應標準函式庫授權聲明。
 
 在含有 `Cargo.toml` 的專案根目錄執行：
 
@@ -146,7 +146,7 @@ target\x86_64-pc-windows-msvc\release\Codex-Conversation-Handoff-Exporter.exe
 
 ## DEBUG 診斷
 
-在程式啟動時於記憶體建立完整事件追蹤，涵蓋命令列選項、來源與目的地檢查、身分判斷、檔案處理、錯誤原因鏈與可取得的呼叫堆疊。當執行過程發生錯誤（即使後續恢復成功），才將先前及後續事件保存為 `%TEMP%\CodexHandoff-Diagnostics\v2.3.1-*.debug.jsonl`；完全沒有錯誤時不建立 DEBUG 檔案。程式不巡覽、不刪除歷史日誌，也不設自動清理期限。
+在程式啟動時於記憶體建立完整事件追蹤，涵蓋命令列選項、來源與目的地檢查、身分判斷、檔案處理、錯誤原因鏈與可取得的呼叫堆疊。當執行過程發生錯誤（即使後續恢復成功），才將先前及後續事件保存為 `%TEMP%\CodexHandoff-Diagnostics\v2.4.0-*.debug.jsonl`；完全沒有錯誤時不建立 DEBUG 檔案。程式不巡覽、不刪除歷史日誌，也不設自動清理期限。
 
 DEBUG 檔可能包含本機完整路徑、對話 ID、原始錯誤內容及相關資料。匯出失敗時，主控台會提供原因與診斷檔位置；使用 `--yes` 時不等待按鍵，回傳非零結束碼、stderr 和 `V2_RESULT` 失敗收據。
 

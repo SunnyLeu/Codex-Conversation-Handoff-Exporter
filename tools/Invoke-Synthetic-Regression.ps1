@@ -332,7 +332,7 @@ try {
     # not a valid correctness test; verify identity and logical content instead.
     $reExportText = [IO.File]::ReadAllText($aPath, $Utf8)
     $reExport = $reExportText | ConvertFrom-Json -ErrorAction Stop
-    Check ([string]$reExport.conversation_id -eq $RootA -and [string]$reExport.exporter_version -eq '2.3.1') 'repeat export retains correct owned conversation ID and candidate version'
+    Check ([string]$reExport.conversation_id -eq $RootA -and [string]$reExport.exporter_version -eq '2.4.0') 'repeat export retains correct owned conversation ID and candidate version'
     Check (@($reExport.source_snapshot.physical_files).Count -eq 3) 'repeat export retains all three physical continuation source snapshots'
     foreach ($token in @('QUAL_ROOT_KEEP','QUAL_ROOT_KEEP2','QUAL_MIDDLE_KEEP','QUAL_LATEST_KEEP')) {
         Check ($reExportText.Contains($token)) "repeat export retains expected message $token"
@@ -380,7 +380,7 @@ try {
     $replyLogs = RunExport '08-async-question-replies' @('--thread-id',$RootReply,'--output-directory',$out,'--yes') $true
     $replyPath = FindHandoff $out $RootReply
     $replyJson = Get-Content -LiteralPath $replyPath -Raw -Encoding UTF8 | ConvertFrom-Json
-    Check ($replyJson.exporter_version -eq '2.3.1') 'async reply EXE reports the candidate version'
+    Check ($replyJson.exporter_version -eq '2.4.0') 'async reply EXE reports the candidate version'
     $answered = @($replyJson.user_input_requests | Where-Object { $_.call_id -eq $replyCall })
     $pending = @($replyJson.user_input_requests | Where-Object { $_.call_id -eq $pendingCall })
     Check ($answered.Count -eq 1 -and $pending.Count -eq 1) 'both async requests retained'
